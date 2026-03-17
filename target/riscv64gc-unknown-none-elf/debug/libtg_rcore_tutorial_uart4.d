@@ -1,0 +1,1 @@
+/home/hdu/study/rust/2026s-ai4ose-lab/tg-rcore-tutorial-ch1-uart/tg-rcore-tutorial-uart/target/riscv64gc-unknown-none-elf/debug/libtg_rcore_tutorial_uart4.rlib: /home/hdu/study/rust/2026s-ai4ose-lab/tg-rcore-tutorial-ch1-uart/tg-rcore-tutorial-uart/target/package/tg-rcore-tutorial-uart4-0.1.0-preview.1/src/lib.rs

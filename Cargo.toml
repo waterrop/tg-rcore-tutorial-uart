@@ -1,0 +1,8 @@
+[package]
+name = "tg-rcore-tutorial-uart4"
+
+version = "0.1.0-preview.1"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
